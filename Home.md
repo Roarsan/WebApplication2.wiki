@@ -13,12 +13,14 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded the model 
 4. Added your 3 favourite movies
 
-Screenshot your code and working UI where appropriate
 
-[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/logbook3-task1)]
+
+[[GITHUB CODE HERE](https://github.com/Roarsan/logbook3-task1)]
 ![](https://github.com/Roarsan/logbook3-task1/blob/master/Screenshot%202022-11-06%20173841.png)
 
  
+***
+
 ## Task 2 MVC Movies (8 Marks)
 
 Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
@@ -31,10 +33,13 @@ Provide suitable evidence in the form of screenshots that you have:
 3. Scaffolded a model
 4. Added your three favourite movies
 
-Screenshot your code and working UI where appropriate
 
-[[INSERT A LINK TO YOUR GITHUB CODE HERE](https://github.com/Roarsan/WebApplication2)]
+
+[[GITHUB CODE HERE](https://github.com/Roarsan/WebApplication2)]
 ![](https://github.com/Roarsan/WebApplication2/blob/master/Screenshot%202022-11-06%20174255.png)
+
+
+***
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
